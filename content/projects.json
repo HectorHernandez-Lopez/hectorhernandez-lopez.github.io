@@ -1,0 +1,257 @@
+[
+  {
+    "slug": "project-nomad",
+    "title": "Project Nomad",
+    "subtitle": "A portable Kali Linux cyberdeck",
+    "category": "systems",
+    "label": "Hardware & Linux",
+    "status": "Built & presented",
+    "icon": "01",
+    "summary": "An Intel NUC, two ESP32 boards, and wireless modules brought together in a portable, battery-powered lab.",
+    "intro": "I built a modular Kali Linux cyberdeck to bring hardware integration and cybersecurity experimentation into one portable system. The project was presented at ECU’s October 2026 technology showcase.",
+    "stack": [
+      "Kali Linux",
+      "Intel NUC",
+      "ESP32",
+      "GPS",
+      "LoRa"
+    ],
+    "work": [
+      "Built the system in an Apache 5800 case around an Intel NUC running Kali Linux.",
+      "Integrated GPS, LoRa, and Wi-Fi scanning modules with two ESP32 boards operating in parallel.",
+      "Integrated a 24 V battery system and wiring provisioned for solar-panel charging, with electrical support from ECU’s ATMAE chapter."
+    ],
+    "outcome": "Presented a working portable platform at ECU. The reported battery runtime is approximately 48 hours; it is a personal observation rather than a controlled benchmark.",
+    "skills": "Linux hardware integration, modular system design, embedded components, and communicating a technical build.",
+    "next": [
+      "Add original build photographs and a labeled component inventory.",
+      "Document wiring, operating procedures, and repeatable runtime measurements."
+    ]
+  },
+  {
+    "slug": "proxmox-homelab",
+    "title": "Proxmox infrastructure lab",
+    "subtitle": "Virtualization, networking, and self-hosted services",
+    "category": "systems",
+    "label": "Infrastructure",
+    "status": "Ongoing lab",
+    "icon": "02",
+    "summary": "A multi-node virtualization environment for learning administration, segmentation, DNS filtering, and backups.",
+    "intro": "My homelab gives me a place to build and troubleshoot infrastructure outside the classroom. It combines Proxmox virtualization with Windows Server, pfSense, and Pi-hole.",
+    "stack": [
+      "Proxmox VE",
+      "KVM / LXC",
+      "Windows Server",
+      "pfSense",
+      "Pi-hole"
+    ],
+    "work": [
+      "Built a multi-node Proxmox VE environment hosting virtual machines and LXC containers.",
+      "Hosted a Windows Server 2022 domain controller.",
+      "Configured pfSense routing, firewall rules, network segmentation, Pi-hole DNS filtering, self-hosted services, and backups."
+    ],
+    "outcome": "Created a personal environment for practicing systems administration and network troubleshooting. Availability, performance, and restore-time benchmarks have not been published.",
+    "skills": "Virtualization, Windows domain administration, routing, firewall policy, DNS, and service maintenance.",
+    "next": [
+      "Publish a sanitized topology and an inventory of services.",
+      "Capture a backup-and-restore exercise with its validation results."
+    ]
+  },
+  {
+    "slug": "enterprise-mdm",
+    "title": "Securing 200+ mobile devices",
+    "subtitle": "Enterprise MDM and Secure Gateway deployment",
+    "category": "security",
+    "label": "Enterprise security",
+    "status": "Internship project",
+    "icon": "03",
+    "summary": "Mobile device provisioning and security policy work during my cybersecurity internship at Lumbee River EMC.",
+    "intro": "During my May–September 2026 cybersecurity internship with North Carolina’s Electric Cooperatives at Lumbee River EMC, I worked on enterprise endpoint security and mobile device administration.",
+    "stack": [
+      "ManageEngine MDM",
+      "Secure Gateway",
+      "Patch Manager",
+      "KnowBe4"
+    ],
+    "work": [
+      "Deployed a ManageEngine MDM environment integrated with a Secure Gateway for external device management and communication.",
+      "Helped provision and secure more than 200 corporate mobile devices, including encryption, network access, and data-protection policies.",
+      "Supported endpoint patch distribution and vulnerability remediation with ManageEngine Patch Manager.",
+      "Designed and assessed simulated phishing campaigns in KnowBe4."
+    ],
+    "outcome": "Gained hands-on experience supporting a corporate mobile fleet and working with an IT/security team. This is a high-level account of my contribution; employer configurations and internal artifacts are not included.",
+    "skills": "Endpoint administration, mobile security policy, patch operations, phishing awareness, and cross-team communication.",
+    "next": [
+      "Develop a separate personal MDM lab that can be documented publicly."
+    ]
+  },
+  {
+    "slug": "ctf-field-notes",
+    "title": "CTF competition field notes",
+    "subtitle": "From investigation to documented solutions",
+    "category": "security",
+    "label": "Competitions",
+    "status": "2026 competitions",
+    "icon": "04",
+    "summary": "A first-place bracket finish at StormCTF / InfoSeCon, plus a fifth-place team result at ECU’s National Guard CTF.",
+    "intro": "CTFs give me a focused way to practice investigation, collaborate under time pressure, and explain the path from a clue to a solution. I documented challenge solutions during InfoSeCon 2026.",
+    "stack": [
+      "Kali Linux",
+      "Nmap",
+      "SSH",
+      "Web challenges",
+      "Technical writing"
+    ],
+    "work": [
+      "Placed first in my bracket at the StormCTF competition hosted during InfoSeCon 2026, organized by the ISSA Raleigh Chapter.",
+      "Placed fifth out of ten teams at the ECU / NC National Guard Hack the Box CTF on October 23, 2026.",
+      "Worked through challenges involving service enumeration, SSH authentication, HTTP parameters, and hash analysis.",
+      "Volunteered at InfoSeCon 2026 and connected with the local cybersecurity community."
+    ],
+    "outcome": "Built experience in collaborative problem-solving and challenge documentation. Original challenge write-up files are not bundled with this portfolio; this page summarizes the participation and results.",
+    "skills": "Enumeration, hypothesis testing, team communication, and explaining evidence clearly.",
+    "next": [
+      "Add the original write-ups with challenge context, reasoning, and lessons learned.",
+      "Include screenshots and organizer acknowledgments where appropriate."
+    ]
+  },
+  {
+    "slug": "local-ai",
+    "title": "Local AI on personal hardware",
+    "subtitle": "Exploring cybersecurity workflows with Ollama",
+    "category": "systems",
+    "label": "AI experimentation",
+    "status": "Experiments",
+    "icon": "05",
+    "summary": "Running local language models and exploring the tradeoffs between model size, hardware limits, and useful output.",
+    "intro": "I use Ollama to experiment with locally hosted language models for cybersecurity research and learning. My focus is understanding what can run on personal hardware and how to evaluate the results.",
+    "stack": [
+      "Ollama",
+      "Qwen 2.5",
+      "Local inference",
+      "Linux"
+    ],
+    "work": [
+      "Configured Ollama for local model inference on laptop hardware.",
+      "Ran Qwen 2.5 32B along with other models in approximately the 27B and 8B classes.",
+      "Explored cybersecurity-focused prompts and the resource constraints of local inference."
+    ],
+    "outcome": "Developed practical familiarity with local model deployment. This is exploratory work; no formal accuracy or performance benchmark is claimed.",
+    "skills": "Local inference setup, hardware resource awareness, model selection, and critical review of AI-generated output.",
+    "next": [
+      "Publish hardware, model, quantization, and prompt details for repeatable experiments.",
+      "Compare output quality against a small set of known-answer security questions."
+    ]
+  },
+  {
+    "slug": "ccna-networking",
+    "title": "CCNA networking lab notebook",
+    "subtitle": "Routing, switching, and learning in public",
+    "category": "learning",
+    "label": "Networking & education",
+    "status": "CCNA in preparation",
+    "icon": "06",
+    "summary": "Packet Tracer labs covering VLANs, routing, wireless configuration, and switch security, alongside my CCNA studies.",
+    "intro": "I am studying for the CCNA and building my networking fundamentals through Packet Tracer exercises and hands-on lab support at ECU. My TikTok and YouTube content direction centers on sharing the concepts and study methods I am learning.",
+    "stack": [
+      "Cisco Packet Tracer",
+      "IPv4 / IPv6",
+      "VLANs",
+      "Routing",
+      "Switch security"
+    ],
+    "work": [
+      "Worked through VLAN and router-subinterface configurations, including management and native VLAN concepts.",
+      "Practiced IPv4 and IPv6 static routes, including floating static-route administrative distance.",
+      "Worked through switch security and wireless LAN controller configuration exercises.",
+      "Studied spanning tree and PVST+ concepts; assisted students with cabling, switch/router configuration, and connectivity troubleshooting as an ECU Networking Lab Assistant."
+    ],
+    "outcome": "Built a growing foundation in networking configuration and troubleshooting. CCNA is in preparation; I am not presenting it as an earned certification.",
+    "skills": "Addressing, subnetting, routing and switching, configuration verification, and explaining technical concepts.",
+    "next": [
+      "Add original lab topologies and sanitized configurations.",
+      "Pair each lab with a short explanation or concept graphic for TikTok and a longer YouTube walkthrough."
+    ]
+  },
+  {
+    "slug": "ibm-z",
+    "title": "IBM Z mainframe foundations",
+    "subtitle": "Enterprise Server Technology coursework",
+    "category": "learning",
+    "label": "Mainframe coursework",
+    "status": "Academic labs",
+    "icon": "07",
+    "summary": "Introductory z/OS, TSO/ISPF, JCL, REXX, and SORT workflows through ECU’s Enterprise Server Technology course.",
+    "intro": "In ICTN 3210-601 at ECU, I used TN3270 access to an IBM mainframe to practice basic enterprise server workflows. This is coursework and introductory lab exposure.",
+    "stack": [
+      "IBM Z / z/OS",
+      "TSO / ISPF",
+      "JCL",
+      "REXX",
+      "SORT"
+    ],
+    "work": [
+      "Practiced data set and member operations through TSO/ISPF.",
+      "Worked with REXX scripting, JCL, and SORT batch workflows.",
+      "Studied JES2, SDSF, z/OS security, LPARs, and Parallel Sysplex architecture."
+    ],
+    "outcome": "Gained exposure to mainframe terminology and operational workflows alongside modern Linux and virtualization projects.",
+    "skills": "Enterprise platform literacy, structured batch processing, and working in an unfamiliar operating environment.",
+    "next": [
+      "Publish original, non-assessment lab notes and small illustrative examples."
+    ]
+  },
+  {
+    "slug": "ai-log-analyzer",
+    "title": "AI security log analyzer",
+    "subtitle": "A Python project in development",
+    "category": "security",
+    "label": "Python & security",
+    "status": "In development",
+    "icon": "08",
+    "summary": "A planned Python workflow for security log analysis, connecting my programming studies with local AI experiments.",
+    "intro": "This project is in development. The goal is to explore a Python workflow for security log analysis and investigate where local AI may help explain findings.",
+    "stack": [
+      "Python",
+      "Security logs",
+      "Local AI"
+    ],
+    "work": [
+      "Defined the project direction around Python-based security log analysis.",
+      "Prepared a starter project as a basis for implementation. The starter source is not included in this portfolio package."
+    ],
+    "outcome": "The portfolio records the project direction, not a completed detection tool. No detection accuracy, supported-log coverage, or working integration is claimed.",
+    "skills": "Connecting programming fundamentals, log investigation, and local AI experimentation.",
+    "next": [
+      "Implement and validate parsing against a documented sample log format.",
+      "Add deterministic detection examples and tests before adding model-generated explanations.",
+      "Publish runnable source, sample inputs, limitations, and evaluation results."
+    ]
+  },
+  {
+    "slug": "technical-writing",
+    "title": "Making security understandable",
+    "subtitle": "MFA technical communication",
+    "category": "learning",
+    "label": "Technical writing",
+    "status": "Academic project",
+    "icon": "09",
+    "summary": "Technical descriptions and reports explaining MFA number matching with a focus on clear structure and usable visuals.",
+    "intro": "My technical writing coursework has included explaining MFA number matching through technical descriptions and reports. The work complements the documentation I create for labs and competitions.",
+    "stack": [
+      "Technical reports",
+      "MFA",
+      "Documentation",
+      "Visual communication"
+    ],
+    "work": [
+      "Developed a technical description and report on MFA number matching.",
+      "Revised organization, tables, and graphic formatting to make technical material easier to follow."
+    ],
+    "outcome": "Practiced turning a security concept into reader-oriented documentation. Original assignment documents are not reproduced here.",
+    "skills": "Audience awareness, technical explanation, document structure, and visual clarity.",
+    "next": [
+      "Create a public educational version with original diagrams and cited primary references."
+    ]
+  }
+]
